@@ -3,3 +3,7 @@
 ################################################################################
 
 *.wsuo
+/.vs/SignalTest_Repo/v17/DocumentLayout.json
+/.vs/VSWorkspaceState.json
+/.vs/SignalDetection/v15/Server/sqlite3
+/SignalDetection/bin/Debug/samples

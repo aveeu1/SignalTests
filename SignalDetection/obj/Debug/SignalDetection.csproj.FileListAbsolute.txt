@@ -1,0 +1,7 @@
+C:\Users\aveeu\OneDrive\מסמכים כלליים\my documents\programs\.NET\Console\Tests\SignalDetection\SignalDetection\obj\Debug\SignalDetection.csprojAssemblyReference.cache
+C:\Users\aveeu\OneDrive\מסמכים כלליים\my documents\programs\.NET\Console\Tests\SignalDetection\SignalDetection\obj\Debug\SignalDetection.csproj.CoreCompileInputs.cache
+C:\Users\aveeu\OneDrive\מסמכים כלליים\my documents\programs\.NET\Console\Tests\SignalDetection\SignalDetection\bin\Debug\SignalDetection.exe.config
+C:\Users\aveeu\OneDrive\מסמכים כלליים\my documents\programs\.NET\Console\Tests\SignalDetection\SignalDetection\bin\Debug\SignalDetection.exe
+C:\Users\aveeu\OneDrive\מסמכים כלליים\my documents\programs\.NET\Console\Tests\SignalDetection\SignalDetection\bin\Debug\SignalDetection.pdb
+C:\Users\aveeu\OneDrive\מסמכים כלליים\my documents\programs\.NET\Console\Tests\SignalDetection\SignalDetection\obj\Debug\SignalDetection.exe
+C:\Users\aveeu\OneDrive\מסמכים כלליים\my documents\programs\.NET\Console\Tests\SignalDetection\SignalDetection\obj\Debug\SignalDetection.pdb
